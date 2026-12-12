@@ -47,3 +47,9 @@ The project explores:
 
 ## Objective
 To transform raw customer support data into meaningful business insights that can help improve customer experience, operational efficiency, and service quality.
+
+## Tableau Public Dashboard
+
+Explore the interactive Tableau dashboards here:
+
+[View Customer Support Intelligence & Performance Analytics on Tableau Public](https://public.tableau.com/app/profile/pradeep.asudani/viz/CustomerSupportIntelligencePerformanceAnalytics/CustomerSupportIntelligenceBusinessInsights?publish=yes)
