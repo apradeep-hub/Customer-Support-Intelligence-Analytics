@@ -77,3 +77,66 @@ Explore the interactive Tableau dashboards here:
 4. **Power BI Development:** Created interactive dashboards to monitor key business KPIs.
 5. **Tableau Visualization:** Developed worksheets, interactive dashboards, and a Tableau Story.
 6. **Business Insights:** Identified performance trends and opportunities to improve customer experience and operational efficiency.
+
+---
+
+## Business Questions Answered
+
+- What is the monthly trend in customer support tickets?
+- Which support channel receives the highest ticket volume?
+- Which issue types generate the most customer complaints?
+- Which agents demonstrate better performance?
+- What is the average customer satisfaction (CSAT) score?
+- Which priority level has the highest escalation rate?
+- How do repeat customers differ from new customers?
+- Which regions have higher ticket escalation rates?
+
+- ---
+
+## Key Business Insights
+
+- **Total Tickets:** Analyzed 10,000 customer support records.
+- **Most Common Issue:** Delivery, with 2,204 tickets.
+- **Highest Volume Channel:** Call, with 3,797 tickets.
+- **Customer Satisfaction:** Average CSAT score of 4.03 out of 5.
+- **Escalation Rate:** 18.30% of tickets were escalated.
+- **High-Priority Tickets:** Recorded the highest escalation rate at 30.98%.
+- **Monthly Escalations:** July recorded the highest escalation rate at 21.48%.
+- **Agent Performance:** Agent_02 handled the highest ticket volume, with 524 tickets.
+- **Resolution Efficiency:** Agent_09 recorded the lowest average resolution time of 14.95 hours.
+- **Ticket Closure:** Overall closure rate was 91.09%.
+
+- ---
+
+## Skills Demonstrated
+
+- **Microsoft Excel:** Data cleaning, data validation, pivot tables, and analysis.
+- **MySQL:** SQL queries, filtering, grouping, aggregations, and data analysis.
+- **Power BI:** KPI development, interactive dashboards, and business reporting.
+- **Tableau:** Data visualization, calculated fields, worksheets, dashboards, and storytelling.
+- **Business Analysis:** Identifying trends, evaluating performance, and generating actionable insights.
+- **Data Interpretation:** Translating analytical findings into meaningful business recommendations.
+
+- ---
+
+## Project Notes & Limitations
+
+- The analysis is based on a dataset containing 10,000 customer support records.
+- The dataset represents a sample of customer support operations for 2025.
+- Findings reflect the available data and its underlying assumptions.
+- The analysis identifies trends and patterns but does not establish cause-and-effect relationships.
+- Dashboard results may vary based on applied filters and selections.
+
+- ---
+
+## Project Deliverables
+
+| Deliverable | File |
+|---|---|
+| Excel Dataset | `Customer_Support_Project_Dataset_1.xlsx` |
+| CSV Dataset | `Customer_Support_Tickets_2025.csv` |
+| MySQL Queries | `Project_Customer Support Project.sql` |
+| Power BI Dashboard | `Customer_Support_Intelligence_Analytics.pbix` |
+| Tableau Report | `Customer_Support_Intelligence_Tableau.pdf` |
+
+**Interactive Tableau Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/pradeep.asudani/viz/CustomerSupportIntelligencePerformanceAnalytics/CustomerSupportIntelligenceBusinessInsights?publish=yes)
