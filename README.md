@@ -66,3 +66,14 @@ Explore the interactive Tableau dashboards here:
 
 ### 3. Customer Experience Dashboard
 ![Customer Experience](Tableau_Customer_Experience.png)
+
+---
+
+## Project Workflow
+
+1. **Data Collection:** Imported 10,000 customer support records.
+2. **Data Cleaning:** Checked missing values, duplicate records, and data consistency using Excel.
+3. **SQL Analysis:** Used MySQL queries, aggregations, and calculations to analyze customer support performance.
+4. **Power BI Development:** Created interactive dashboards to monitor key business KPIs.
+5. **Tableau Visualization:** Developed worksheets, interactive dashboards, and a Tableau Story.
+6. **Business Insights:** Identified performance trends and opportunities to improve customer experience and operational efficiency.
