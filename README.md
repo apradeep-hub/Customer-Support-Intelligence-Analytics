@@ -59,13 +59,13 @@ Explore the interactive Tableau dashboards here:
 ## Dashboard Previews
 
 ### 1. Executive Overview
-![Executive Overview](Tableau_Executive_Overview.png)
+![Executive Overview](Screenshots/Tableau_Executive_Overview.png)
 
 ### 2. Agent Performance Dashboard
-![Agent Performance](Tableau_Agent_Performance.png)
+![Agent Performance](Screenshots/Tableau_Agent_Performance.png)
 
 ### 3. Customer Experience Dashboard
-![Customer Experience](Tableau_Customer_Experience.png)
+![Customer Experience](Screenshots/Tableau_Customer_Experience.png)
 
 ---
 
@@ -133,10 +133,10 @@ Explore the interactive Tableau dashboards here:
 
 | Deliverable | File |
 |---|---|
-| Excel Dataset | `Customer_Support_Project_Dataset_1.xlsx` |
-| CSV Dataset | `Customer_Support_Tickets_2025.csv` |
-| MySQL Queries | `Project_Customer Support Project.sql` |
-| Power BI Dashboard | `Customer_Support_Intelligence_Analytics.pbix` |
-| Tableau Report | `Customer_Support_Intelligence_Tableau.pdf` |
+| Excel Dataset | `Dataset/Customer_Support_Project_Dataset_1.xlsx` |
+| CSV Dataset | `Dataset/Customer_Support_Tickets_2025.csv` |
+| MySQL Queries | `SQL/Project_Customer Support Project.sql` |
+| Power BI Dashboard | `Power-BI/Customer_Support_Intelligence_Analytics.pbix` |
+| Tableau Report | `	Tableau/Customer_Support_Intelligence_Tableau.pdf` |
 
 **Interactive Tableau Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/pradeep.asudani/viz/CustomerSupportIntelligencePerformanceAnalytics/CustomerSupportIntelligenceBusinessInsights?publish=yes)
