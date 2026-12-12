@@ -1,9 +1,9 @@
 # Customer Support Intelligence & Performance Analytics
 
 ## Project Overview
-An end-to-end Data Analytics project focused on analyzing customer support operations using Excel, MySQL, Power BI, and Tableau.
+## Customer Support Intelligence & Performance Analytics
 
-The project uses 10,000 customer support records to identify operational trends, evaluate agent performance, understand customer satisfaction, and generate actionable business insights.
+An end-to-end Data Analytics project analyzing 10,000 customer support records to evaluate operational performance, customer satisfaction, ticket resolution, and escalations. Developed using Excel, MySQL, Power BI, and Tableau to generate meaningful business insights and support data-driven decision-making.
 
 ## Tools & Technologies
 - Microsoft Excel – Data cleaning and analysis
@@ -53,3 +53,16 @@ To transform raw customer support data into meaningful business insights that ca
 Explore the interactive Tableau dashboards here:
 
 [View Customer Support Intelligence & Performance Analytics on Tableau Public](https://public.tableau.com/app/profile/pradeep.asudani/viz/CustomerSupportIntelligencePerformanceAnalytics/CustomerSupportIntelligenceBusinessInsights?publish=yes)
+
+---
+
+## Dashboard Previews
+
+### 1. Executive Overview
+![Executive Overview](Tableau_Executive_Overview.png)
+
+### 2. Agent Performance Dashboard
+![Agent Performance](Tableau_Agent_Performance.png)
+
+### 3. Customer Experience Dashboard
+![Customer Experience](Tableau_Customer_Experience.png)
