@@ -137,6 +137,6 @@ Explore the interactive Tableau dashboards here:
 | CSV Dataset | `Dataset/Customer_Support_Tickets_2025.csv` |
 | MySQL Queries | `SQL/Project_Customer Support Project.sql` |
 | Power BI Dashboard | `Power-BI/Customer_Support_Intelligence_Analytics.pbix` |
-| Tableau Report | `	Tableau/Customer_Support_Intelligence_Tableau.pdf` |
+| Tableau Report | `Tableau/Customer_Support_Intelligence_Tableau.pdf` |
 
 **Interactive Tableau Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/pradeep.asudani/viz/CustomerSupportIntelligencePerformanceAnalytics/CustomerSupportIntelligenceBusinessInsights?publish=yes)
